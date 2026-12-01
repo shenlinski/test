@@ -1,0 +1,14 @@
+# 编译产物，不用上传
+bin/
+obj/
+*.exe
+*.o
+*.obj
+
+# Code::Blocks 每次打开自动重新生成，不用上传
+*.depend
+*.layout
+
+# 系统垃圾文件
+Thumbs.db
+desktop.ini
